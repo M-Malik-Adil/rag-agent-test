@@ -121,6 +121,8 @@ export class QdrantService implements OnModuleInit {
     });
   }
 
+
+  
   async search(vector: number[]) {
     return this.client.search('documents', {
       vector,
